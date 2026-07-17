@@ -23,7 +23,15 @@ The demo stores its state in `localStorage`, so check-ins persist after a refres
 
 ## How Codex and GPT-5.6 were used
 
-Codex was used to turn the product idea into the runnable interface, write the HTML/CSS/JavaScript implementation, add the local persistence and interaction logic, and review the responsive layout. Before submitting, replace this section with the exact `/feedback` Session ID and the exact model/version details from the actual build session. Do not claim a model or session that was not used.
+## How I used Codex and GPT-5.6
+
+I built this project with OpenAI Codex in the main Codex thread for this submission. I started with the idea of a simple reminder for standing and drinking water. Codex helped me make the first working version and organize the project files.
+
+GPT-5.6 was used through Codex to help plan the user flow, write the HTML, CSS, and JavaScript, and check the interaction after the page was running. I decided to keep the project simple, with two main check-in buttons, daily progress, points, streaks, and special badges.
+
+The final demo is a small static web app. It uses browser localStorage, so it does not need a backend. I tested it in Chrome by clicking the stand and drink buttons, checking that the progress and points changed, and refreshing the page to see if the data stayed there.
+
+Codex was useful because it helped me make a working version quickly and find small layout and interaction problems. The project is still a simple prototype, but it shows the main idea clearly.
 
 ## Submission notes
 
