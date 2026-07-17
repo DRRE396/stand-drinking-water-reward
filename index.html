@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7faf8" />
+    <title>Stand&amp;drinking water Reward</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <div class="brand">
+          <span>Stand&amp;drinking water</span>
+          <strong>Reward</strong>
+        </div>
+
+        <nav class="nav-list">
+          <button class="nav-item active" type="button" data-section="dashboard"><span class="nav-icon">⌂</span>Dashboard</button>
+          <button class="nav-item" type="button" data-section="checkins"><span class="nav-icon">✓</span>Check-ins</button>
+          <button class="nav-item" type="button" data-section="progress"><span class="nav-icon">▥</span>Progress</button>
+          <button class="nav-item" type="button" data-section="badges"><span class="nav-icon">✦</span>Badges</button>
+          <button class="nav-item" type="button" data-section="rewards"><span class="nav-icon">♔</span>Rewards</button>
+        </nav>
+
+        <div class="sidebar-stat">
+          <span class="stat-orb">◒</span>
+          <div>
+            <small>Lifetime hydration</small>
+            <strong id="lifetimeHydration">36.2 L</strong>
+            <span>That’s 72 bottles!</span>
+          </div>
+        </div>
+
+        <button class="nav-item settings" type="button" data-section="settings"><span class="nav-icon">⚙</span>Settings</button>
+        <button class="sign-out" type="button">↪ <span>Sign out</span></button>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <h1>Good morning, Alex! <span aria-hidden="true">☀️</span></h1>
+            <p>Small habits. Big impact.</p>
+          </div>
+          <div class="date-user">
+            <span class="calendar">▣</span>
+            <span>Today</span>
+            <span class="avatar">A</span>
+          </div>
+        </header>
+
+        <section class="reminder-banner" id="reminderBanner" aria-live="polite">
+          <span class="pulse-dot"></span>
+          <div><strong id="reminderTitle">Your next reminder is in 28 minutes</strong><span id="reminderCopy">A quick break now keeps your energy up.</span></div>
+          <button class="ghost-button" id="snoozeButton" type="button">Snooze 10 min</button>
+        </section>
+
+        <section class="hero-actions" aria-label="Daily check-ins">
+          <article class="action-card stand-card">
+            <div class="action-illustration person-mark" aria-hidden="true">♟</div>
+            <div class="action-content">
+              <h2>Stand</h2>
+              <p>Stand up and move!</p>
+              <button class="primary-action teal" id="standButton" type="button"><span>✓</span> I just stood up</button>
+              <div class="goal-row"><span>Goal: 6 stand sessions today</span><strong id="standCount">4 / 6</strong></div>
+            </div>
+          </article>
+          <article class="action-card hydrate-card">
+            <div class="action-illustration bottle-mark" aria-hidden="true">♙</div>
+            <div class="action-content">
+              <h2>Hydrate</h2>
+              <p>Drink water. Feel better.</p>
+              <button class="primary-action coral" id="waterButton" type="button"><span>◒</span> I just drank water</button>
+              <div class="goal-row"><span>Goal: 8 glasses today</span><strong id="waterCount">5 / 8</strong></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="stats-grid" aria-label="Progress summary">
+          <article class="panel progress-panel">
+            <div class="panel-heading"><h2>Daily progress</h2><span class="mini-label">TODAY</span></div>
+            <div class="progress-content">
+              <div class="progress-ring" id="progressRing"><div><strong id="progressPercent">70%</strong><span>complete</span></div></div>
+              <div class="progress-breakdown">
+                <div><span class="break-icon teal-text">♟</span><span>Stand<strong id="standBreakdown">4 / 6</strong></span></div>
+                <div><span class="break-icon coral-text">◒</span><span>Hydrate<strong id="waterBreakdown">5 / 8</strong></span></div>
+              </div>
+            </div>
+            <p class="panel-note">Great job! Keep building your healthy day.</p>
+          </article>
+
+          <article class="panel streak-panel">
+            <div class="panel-heading"><h2>Current streak</h2><span class="mini-label">BEST 18</span></div>
+            <div class="streak-number"><span aria-hidden="true">♨</span><strong id="streakNumber">12</strong><small>days</small></div>
+            <p class="center-note">You’re on a roll.</p>
+            <div class="week-dots" aria-label="Weekly streak"><span class="done">W</span><span class="done">T</span><span class="done">F</span><span class="done">S</span><span class="done">S</span><span>M</span><span>T</span></div>
+          </article>
+
+          <article class="panel rewards-panel">
+            <div class="panel-heading"><h2>Rewards</h2><span class="mini-label">2,450 PTS</span></div>
+            <div class="reward-row"><span class="reward-icon aqua">★</span><span>Points balance<strong id="pointsBalance">2,450</strong></span><span class="chevron">›</span></div>
+            <div class="reward-row"><span class="reward-icon purple">♔</span><span>Points to next reward<strong id="nextReward">550</strong></span><span class="chevron">›</span></div>
+            <button class="text-link" type="button" data-section="rewards">View all rewards <span>→</span></button>
+          </article>
+        </section>
+
+        <section class="badges-section panel" id="badgesSection">
+          <div class="section-heading"><div><h2>Your badges</h2><p>Exclusive milestones you can earn one healthy break at a time.</p></div><button class="text-link" type="button" data-section="badges">View all badges <span>→</span></button></div>
+          <div class="badge-list" id="badgeList"></div>
+        </section>
+
+        <footer class="footer-line"><span>♥</span> Every stand. Every sip. A better you.</footer>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
